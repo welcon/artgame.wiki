@@ -1,1 +1,1 @@
-Welcome to the artgame wiki!
+# Artgame wiki!
